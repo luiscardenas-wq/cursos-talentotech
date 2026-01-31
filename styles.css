@@ -1,0 +1,99 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: #5c94fc;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.mario-container {
+    position: relative;
+}
+
+.mario {
+    width: 40px;
+    height: 40px;
+    background: red;
+    border-radius: 50%;
+    position: absolute;
+    top: -60px;
+    left: 50%;
+    animation: jump 1.5s infinite;
+}
+
+@keyframes jump {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-40px); }
+    100% { transform: translateY(0); }
+}
+
+.calculator {
+    background: #ffffff;
+    border: 5px solid red;
+    border-radius: 15px;
+    padding: 20px;
+    width: 320px;
+}
+
+h1 {
+    text-align: center;
+    color: red;
+}
+
+#display {
+    width: 100%;
+    height: 45px;
+    font-size: 1.6em;
+    text-align: right;
+    padding: 5px;
+    border: 3px solid yellow;
+    margin-bottom: 10px;
+}
+
+.buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 6px;
+}
+
+button {
+    padding: 15px;
+    font-size: 1.1em;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    background: #f2f2f2;
+}
+
+button:hover {
+    transform: scale(1.05);
+}
+
+.op {
+    background: yellow;
+}
+
+.equal {
+    background: blue;
+    color: white;
+}
+
+.clear {
+    grid-column: span 4;
+    background: red;
+    color: white;
+}
+
+.ai-box {
+    margin-top: 15px;
+    background: #ffeb3b;
+    padding: 10px;
+    border-radius: 8px;
+    border: 3px solid blue;
+}
+
+.ai-box h3 {
+    margin: 0;
+    color: red;
+}

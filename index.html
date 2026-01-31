@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Calculadora Mario Bros</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<div class="mario-container">
+    <div class="mario"></div>
+
+    <div class="calculator">
+        <h1>🍄 Mario Calculator 🍄</h1>
+
+        <input type="text" id="display" disabled>
+
+        <div class="buttons">
+            <button onclick="add('7')">7</button>
+            <button onclick="add('8')">8</button>
+            <button onclick="add('9')">9</button>
+            <button class="op" onclick="add('/')">÷</button>
+
+            <button onclick="add('4')">4</button>
+            <button onclick="add('5')">5</button>
+            <button onclick="add('6')">6</button>
+            <button class="op" onclick="add('*')">×</button>
+
+            <button onclick="add('1')">1</button>
+            <button onclick="add('2')">2</button>
+            <button onclick="add('3')">3</button>
+            <button class="op" onclick="add('-')">−</button>
+
+            <button onclick="add('0')">0</button>
+            <button onclick="add('.')">.</button>
+            <button class="equal" onclick="calculate()">=</button>
+            <button class="op" onclick="add('+')">+</button>
+
+            <button class="clear" onclick="clearDisplay()">C</button>
+        </div>
+
+        <div class="ai-box">
+            <h3>🤖 Consejo de Mario</h3>
+            <p id="aiSuggestion">¡Vamos! Haz algunos cálculos 🍄</p>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
